@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7e0a40a9-767e-45e7-af38-77f1fe3756d1" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore 2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/LICENSE 2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README 2.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README_使用说明 2.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README_使用说明.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Redis实验文档说明.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_config 2.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom 2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/embedding_trainer 2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/embedding_trainer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/ml-25m/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/ml-25m/genome-tags.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/ml-25m/links.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/ml-25m/movies.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/ml-25m/tags.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/graph_embedding.model" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/graph_embeddingEmb.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/graph_embedding_vectors.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/item2vec.model" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/item2vecEmb.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/item2vec_vectors.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/user_embeddings.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output/user_embeddingsEmb.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/graph_embedding.model" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/graph_embeddingEmb.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/graph_embedding_vectors.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/item2vec.model" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/item2vecEmb.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/item2vec_vectors.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/user_embeddings.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/output_large/user_embeddingsEmb.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/requirements 2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/simple_embedding_trainer 2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_embedding/simple_embedding_trainer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/RecSysServer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/RecSysServer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/config/ModelConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/config/ModelConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/datamanager/DataManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/datamanager/DataManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/recprocess/RecForYouProcess.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/recprocess/RecForYouProcess.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/service/ModelService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/service/ModelService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/util/Config.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/util/Config.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/util/RedisDataMigrator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sparrowrecsys/online/util/RedisDataMigrator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/webroot/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/webroot/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/webroot/js/recsys.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/webroot/js/recsys.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/RecSysServer.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/RecSysServer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/config/ModelConfig$ModelVersion.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/config/ModelConfig$ModelVersion.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/config/ModelConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/config/ModelConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/datamanager/DataManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/datamanager/DataManager.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/recprocess/RecForYouProcess.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/recprocess/RecForYouProcess.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/service/ModelService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/service/ModelService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/util/Config.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/sparrowrecsys/online/util/Config.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/webroot/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/webroot/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/webroot/js/recsys.js" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/webroot/js/recsys.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/使用说明 2.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/使用说明.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/实验4-Redis集成实验手册.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/实验4-Redis集成实验报告.html" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;saileach-jin&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Andylishengrui/SparrowRecSys.git&quot;,
+    &quot;accountId&quot;: &quot;7f220f57-c75e-4de0-b615-cc42f83fd873&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="36q24Bsj74m4qcUmOjuqq0BvpAR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;应用程序.OfflineModelComparator.executor&quot;: &quot;Run&quot;,
+    &quot;应用程序.RecSysServer.executor&quot;: &quot;Run&quot;,
+    &quot;应用程序.RedisDataMigrator.executor&quot;: &quot;Run&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-cffe25b9f5b3-intellij.indexing.shared.core-IU-253.28294.334" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="7e0a40a9-767e-45e7-af38-77f1fe3756d1" name="更改" comment="" />
+      <created>1765719589333</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765719589333</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
