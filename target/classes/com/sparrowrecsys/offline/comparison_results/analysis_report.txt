@@ -1,0 +1,71 @@
+============================================================
+Deep Learning Recommendation Model Quantitative Comparison Report
+============================================================
+Generated: 2025-12-16 18:58:41
+Test Samples: 110778
+
+1. Model Overview
+----------------------------------------
+Baseline (EmbeddingMLP): tensorflow\saved_EmbeddingMLP_models
+DeepFM: tensorflow\saved_DeepFM_models
+DIN: tensorflow\saved_DIN_models
+
+2. Performance Comparison Results
+----------------------------------------
+
+Baseline (EmbeddingMLP):
+  AUC: 0.7682
+  Accuracy: 0.7008
+  F1 Score: 0.7263
+  LogLoss: 0.5875
+  Inference Time (s): 35.5730
+  Samples per Second: 3114.1002
+
+DeepFM:
+  AUC: 0.6978
+  Accuracy: 0.6489
+  F1 Score: 0.6936
+  LogLoss: 0.7604
+  Inference Time (s): 51.6302
+  Samples per Second: 2145.6058
+
+DIN:
+  AUC: 0.7684
+  Accuracy: 0.7016
+  F1 Score: 0.7643
+  LogLoss: 0.5783
+  Inference Time (s): 36.3756
+  Samples per Second: 2545.1159
+
+3. Best Model Analysis
+----------------------------------------
+AUC: DIN (0.7684)
+Accuracy: DIN (0.7016)
+F1 Score: DIN (0.7643)
+LogLoss: DIN (0.5783)
+Inference Time (s): Baseline (EmbeddingMLP) (35.5730)
+Samples per Second: Baseline (EmbeddingMLP) (3114.1002)
+
+Best Overall Model: DIN
+
+4. Data Filtering Information
+----------------------------------------
+DIN:
+  Valid samples: 92580
+  Total samples: 110778
+  Valid ratio: 83.6%
+  Removed invalid samples: 18198
+
+5. Conclusions and Recommendations
+----------------------------------------
+1. Best Overall Performance: DIN
+
+2. Model Selection Recommendations:
+   • For highest accuracy: Choose model with highest AUC
+   • For real-time response: Choose model with shortest inference time
+   • For balanced performance: Refer to composite score
+
+3. Deployment Recommendations:
+   • Production environment: Use SavedModel format (.pb)
+   • Continued training: Use H5 format
+   • Model monitoring: Regularly re-evaluate model performance

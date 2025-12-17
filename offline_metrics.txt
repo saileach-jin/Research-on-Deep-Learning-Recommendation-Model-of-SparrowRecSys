@@ -1,0 +1,22 @@
+Offline Model Comparison
+ratings=E:\Code\git_project\Lab 4-5\SparrowRecSys\target\classes\webroot\sampledata\ratings.csv
+modeldata=E:\Code\git_project\Lab 4-5\SparrowRecSys\target\classes\webroot\modeldata
+
+K=5 Version=STANDARD | P@5=0.0175 R@5=0.0875 NDCG@5=0.0550 MAP@5=0.0444 MRR@5=0.0444 | users=28461 | movieEmb=881 | time=2.61s
+K=5 Version=LARGE | P@5=0.0066 R@5=0.0330 NDCG@5=0.0213 MAP@5=0.0175 MRR@5=0.0175 | users=28461 | movieEmb=8859 | time=90.46s
+K=5 Version=MLP | P@5=0.0073 R@5=0.0364 NDCG@5=0.0179 MAP@5=0.0119 MRR@5=0.0119 | users=28461 | movieEmb=1000 | time=1.70s
+K=5 Version=DIN | P@5=0.0029 R@5=0.0146 NDCG@5=0.0085 MAP@5=0.0066 MRR@5=0.0066 | users=28461 | movieEmb=1000 | time=1.95s
+K=5 Version=DEEPFM | P@5=0.0036 R@5=0.0180 NDCG@5=0.0107 MAP@5=0.0084 MRR@5=0.0084 | users=28461 | movieEmb=1000 | time=1.69s
+
+K=10 Version=STANDARD | P@10=0.0148 R@10=0.1482 NDCG@10=0.0744 MAP@10=0.0523 MRR@10=0.0523 | users=28461 | movieEmb=881 | time=1.87s
+K=10 Version=LARGE | P@10=0.0053 R@10=0.0525 NDCG@10=0.0276 MAP@10=0.0201 MRR@10=0.0201 | users=28461 | movieEmb=8859 | time=85.54s
+K=10 Version=MLP | P@10=0.0072 R@10=0.0724 NDCG@10=0.0294 MAP@10=0.0165 MRR@10=0.0165 | users=28461 | movieEmb=1000 | time=1.50s
+K=10 Version=DIN | P@10=0.0028 R@10=0.0280 NDCG@10=0.0128 MAP@10=0.0083 MRR@10=0.0083 | users=28461 | movieEmb=1000 | time=1.78s
+K=10 Version=DEEPFM | P@10=0.0037 R@10=0.0368 NDCG@10=0.0167 MAP@10=0.0108 MRR@10=0.0108 | users=28461 | movieEmb=1000 | time=1.89s
+
+K=20 Version=STANDARD | P@20=0.0118 R@20=0.2362 NDCG@20=0.0965 MAP@20=0.0583 MRR@20=0.0583 | users=28461 | movieEmb=881 | time=1.59s
+K=20 Version=LARGE | P@20=0.0042 R@20=0.0841 NDCG@20=0.0355 MAP@20=0.0222 MRR@20=0.0222 | users=28461 | movieEmb=8859 | time=90.99s
+K=20 Version=MLP | P@20=0.0070 R@20=0.1401 NDCG@20=0.0463 MAP@20=0.0211 MRR@20=0.0211 | users=28461 | movieEmb=1000 | time=1.79s
+K=20 Version=DIN | P@20=0.0025 R@20=0.0499 NDCG@20=0.0183 MAP@20=0.0098 MRR@20=0.0098 | users=28461 | movieEmb=1000 | time=1.70s
+K=20 Version=DEEPFM | P@20=0.0037 R@20=0.0736 NDCG@20=0.0259 MAP@20=0.0133 MRR@20=0.0133 | users=28461 | movieEmb=1000 | time=1.89s
+

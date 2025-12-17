@@ -1,0 +1,128 @@
+{
+  "results": {
+    "Baseline (EmbeddingMLP)": {
+      "Sample Count": 110778,
+      "AUC": 0.768186659813853,
+      "Accuracy": 0.7008250735705646,
+      "LogLoss": 0.5875086054086531,
+      "F1 Score": 0.7262711024480492,
+      "Precision": 0.7479797893877274,
+      "Recall": 0.7057869812986596,
+      "Prediction Mean": 0.5125624537467957,
+      "Prediction Std": 0.28114065527915955,
+      "Precision@5": 1.0,
+      "Recall@5": 8.026326350429408e-05,
+      "Precision@10": 1.0,
+      "Recall@10": 0.00016052652700858816,
+      "Precision@20": 0.95,
+      "Recall@20": 0.0003050004013163175,
+      "Inference Time (s)": 35.573036909103394,
+      "Samples per Second": 3114.1001619586523
+    },
+    "DeepFM": {
+      "Sample Count": 110778,
+      "AUC": 0.6978324010317316,
+      "Accuracy": 0.6488923793533012,
+      "LogLoss": 0.7604387963572978,
+      "F1 Score": 0.6935736738858119,
+      "Precision": 0.6810136765888978,
+      "Recall": 0.7066056665864034,
+      "Prediction Mean": 0.5634173154830933,
+      "Prediction Std": 0.3303366005420685,
+      "Precision@5": 1.0,
+      "Recall@5": 8.026326350429408e-05,
+      "Precision@10": 1.0,
+      "Recall@10": 0.00016052652700858816,
+      "Precision@20": 0.95,
+      "Recall@20": 0.0003050004013163175,
+      "Inference Time (s)": 51.63017439842224,
+      "Samples per Second": 2145.605768152998
+    },
+    "DIN": {
+      "Sample Count": 92580,
+      "AUC": 0.768397411493281,
+      "Accuracy": 0.7016094188809678,
+      "LogLoss": 0.5782645144509957,
+      "F1 Score": 0.7642737070252836,
+      "Precision": 0.6882386389832332,
+      "Recall": 0.8591957330877557,
+      "Prediction Mean": 0.6199634671211243,
+      "Prediction Std": 0.2395661622285843,
+      "Precision@5": 0.8,
+      "Recall@5": 7.67430259775143e-05,
+      "Precision@10": 0.9,
+      "Recall@10": 0.00017267180844940716,
+      "Precision@20": 0.95,
+      "Recall@20": 0.0003645293733931929,
+      "Inference Time (s)": 36.375553607940674,
+      "Samples per Second": 2545.1159038797437,
+      "Original Samples": 110778,
+      "Valid Samples": 92580,
+      "Removed Invalid Samples": 18198,
+      "Valid Sample Ratio": "83.6%"
+    }
+  },
+  "best_models": {
+    "AUC": {
+      "Model": "DIN",
+      "Value": 0.768397411493281,
+      "Direction": "Higher is better"
+    },
+    "Accuracy": {
+      "Model": "DIN",
+      "Value": 0.7016094188809678,
+      "Direction": "Higher is better"
+    },
+    "F1 Score": {
+      "Model": "DIN",
+      "Value": 0.7642737070252836,
+      "Direction": "Higher is better"
+    },
+    "LogLoss": {
+      "Model": "DIN",
+      "Value": 0.5782645144509957,
+      "Direction": "Lower is better"
+    },
+    "Inference Time (s)": {
+      "Model": "Baseline (EmbeddingMLP)",
+      "Value": 35.573036909103394,
+      "Direction": "Lower is better"
+    },
+    "Samples per Second": {
+      "Model": "Baseline (EmbeddingMLP)",
+      "Value": 3114.1001619586523,
+      "Direction": "Higher is better"
+    }
+  },
+  "predictions_summary": {
+    "Baseline (EmbeddingMLP)": {
+      "mean": 0.5125624537467957,
+      "std": 0.28114065527915955,
+      "min": 0.0007924836245365441,
+      "max": 0.9969407916069031,
+      "sample_count": 110778
+    },
+    "DeepFM": {
+      "mean": 0.5634173154830933,
+      "std": 0.3303366005420685,
+      "min": 4.786335807693831e-07,
+      "max": 0.9999996423721313,
+      "sample_count": 110778
+    },
+    "DIN": {
+      "mean": 0.6199634671211243,
+      "std": 0.2395661622285843,
+      "min": 0.0022019813768565655,
+      "max": 0.9956125020980835,
+      "sample_count": 92580
+    }
+  },
+  "valid_masks_info": {
+    "DIN": {
+      "valid_count": 92580,
+      "total_count": 110778,
+      "valid_ratio": "83.6%",
+      "invalid_sample_percentage": "16.4%"
+    }
+  }
+}
